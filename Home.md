@@ -4,5 +4,5 @@ Creative Micro Systems processor boards:
 | Left  | Middle | Right |
 | -------------- | ------------- | ------------- |
 | CMS 9600A MPU  |               | CMS 9609 MPU  |
-|                | CMS9642 SERIAL I/O PROC. |    |
+|                | CMS 9642 SERIAL I/O PROC. |   |
 | CMS 9619A ASBM |               | CMS 9619A MMP |
